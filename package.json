@@ -1,6 +1,6 @@
 {
   "name": "@chuxubank/inshellisense",
-  "version": "0.0.4-fork.2",
+  "version": "0.0.4-fork.3",
   "description": "IDE style command line auto complete",
   "type": "module",
   "engines": {
